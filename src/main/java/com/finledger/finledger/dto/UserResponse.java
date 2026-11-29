@@ -1,5 +1,11 @@
 package com.finledger.finledger.dto;
 
-public class UserResponse {
-    
-}
+import com.finledger.finledger.entity.UserRole;
+import java.time.Instant;
+
+public record UserResponse(
+        Long id,
+        String email,
+        UserRole role,
+        Instant createdAt
+) {}
