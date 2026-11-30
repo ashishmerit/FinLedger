@@ -117,4 +117,8 @@ public class Account {
     public void setStatus(AccountStatus status) {
         this.status = status;
     }
+
+    public void adjustBalance(BigDecimal amount) {
+    this.balance = this.balance.add(amount);
+}
 }
